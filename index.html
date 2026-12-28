@@ -24,12 +24,12 @@
     section{padding:85px 0;border-top:1px solid #ffffff10}.section-tag{color:var(--accent2);font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;font-weight:800}
     h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;margin:8px 0 18px}.muted{color:var(--muted)}
     .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.chip{border:1px solid var(--line);background:#ffffff06;border-radius:99px;padding:8px 13px;color:#c9cee0;font-size:.88rem}
-    .project{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;border:1px solid var(--line);background:linear-gradient(120deg,#14192a,#0d1019);border-radius:20px;padding:28px}
+    .services-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}.service-card{border:1px solid var(--line);background:linear-gradient(145deg,#151a2a,#0d1019);border-radius:16px;padding:24px}.service-card .num{color:var(--accent2);font:700 .78rem ui-monospace,monospace;letter-spacing:.12em}.service-card h3{font-size:1.2rem;margin:12px 0 7px}.service-card p{color:var(--muted);margin:0;font-size:.95rem}.project{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;border:1px solid var(--line);background:linear-gradient(120deg,#14192a,#0d1019);border-radius:20px;padding:28px}
     .project-art{min-height:240px;border-radius:14px;background:radial-gradient(circle at 70% 30%,#50d6c655,transparent 35%),linear-gradient(135deg,#25204a,#101725);display:grid;place-items:center;font-size:2.2rem;font-weight:900;letter-spacing:.12em;color:#e5e6ff}
     .project h3{font-size:1.6rem;margin:8px 0}.project .btn{margin-top:12px}
     .contact-box{padding:35px;border:1px solid var(--line);border-radius:20px;background:#ffffff05;display:flex;align-items:center;justify-content:space-between;gap:25px}
     footer{padding:28px 0;color:var(--muted);font-size:.85rem;border-top:1px solid #ffffff10}
-    @media(max-width:760px){nav{gap:13px;font-size:.8rem}.hero{grid-template-columns:1fr;padding:75px 0;gap:35px;min-height:auto}.visual{min-height:280px}.about-grid,.project{grid-template-columns:1fr}.contact-box{align-items:flex-start;flex-direction:column}section{padding:65px 0}}
+    @media(max-width:760px){nav{gap:13px;font-size:.8rem}.hero{grid-template-columns:1fr;padding:75px 0;gap:35px;min-height:auto}.visual{min-height:280px}.about-grid,.project,.services-grid{grid-template-columns:1fr}.contact-box{align-items:flex-start;flex-direction:column}section{padding:65px 0}}
     @media(max-width:430px){nav{gap:9px}nav a{font-size:.74rem}.logo{font-size:.9rem}}
   </style>
 </head>
@@ -37,7 +37,7 @@
   <div class="wrap">
     <header>
       <a class="logo" href="#home">A <span>MASTER</span></a>
-      <nav aria-label="Main navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+      <nav aria-label="Main navigation"><a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
     </header>
     <main>
       <section class="hero" id="home" style="border:0">
@@ -58,15 +58,25 @@
           <div><p class="muted">I'm Abdulmajid Yau Muazu, also known as A MASTER. I'm interested in web development and creating digital products that solve real problems. I value thoughtful user experiences, continuous learning and purposeful technology.</p><div class="skills"><span class="chip">Web Development</span><span class="chip">Responsive Design</span><span class="chip">Problem Solving</span><span class="chip">Continuous Learning</span></div></div>
         </div>
       </section>
+      <section id="services">
+        <div class="section-tag">02 / Services</div><h2>How I can help</h2>
+        <p class="muted">Practical web services focused on clear design, useful features and a smooth experience across devices.</p>
+        <div class="services-grid">
+          <article class="service-card"><div class="num">SERVICE 01</div><h3>Business & Landing Websites</h3><p>Modern websites that introduce your business, explain your services and help visitors get in touch.</p></article>
+          <article class="service-card"><div class="num">SERVICE 02</div><h3>Personal Portfolio Websites</h3><p>Clean personal websites to present your skills, projects and contact information professionally.</p></article>
+          <article class="service-card"><div class="num">SERVICE 03</div><h3>Responsive Website Design</h3><p>Website layouts designed to work smoothly on mobile phones, tablets and desktop screens.</p></article>
+          <article class="service-card"><div class="num">SERVICE 04</div><h3>Website Updates & Improvements</h3><p>Content updates, layout refinements and practical improvements to existing websites.</p></article>
+        </div>
+      </section>
       <section id="projects">
-        <div class="section-tag">02 / Selected work</div><h2>Featured project</h2><p class="muted" style="margin-bottom:28px">A project I'm building and improving.</p>
+        <div class="section-tag">03 / Selected work</div><h2>Featured project</h2><p class="muted" style="margin-bottom:28px">A project I'm building and improving.</p>
         <article class="project">
           <div class="project-art">SCHOLAR<span style="color:#50d6c6">SPHERE</span></div>
           <div><div class="section-tag">Web platform</div><h3>ScholarSphere</h3><p class="muted">A scholarship discovery platform designed to help students explore scholarship opportunities and access official application information in one place.</p><a class="btn primary" href="https://amaster001.github.io/scholarsphere/" target="_blank" rel="noopener noreferrer">View live project ↗</a></div>
         </article>
       </section>
       <section id="contact">
-        <div class="section-tag">03 / Contact</div><div class="contact-box"><div><h2>Have a project in mind?</h2><p class="muted">Let's connect and discuss how I can help bring your idea to life.</p></div><a class="btn primary" href="mailto:abdulmaster885@gmail.com">Send an email ↗</a></div>
+        <div class="section-tag">04 / Contact</div><div class="contact-box"><div><h2>Have a project in mind?</h2><p class="muted">Let's connect and discuss how I can help bring your idea to life.</p></div><a class="btn primary" href="mailto:abdulmaster885@gmail.com">Send an email ↗</a></div>
       </section>
     </main>
     <footer>© <span id="year"></span> A MASTER · Abdulmajid Yau Muazu</footer>
